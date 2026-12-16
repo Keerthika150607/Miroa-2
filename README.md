@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # miora
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Miroa-2
+>>>>>>> d5092ad3f4c33ba29a0e31a01c41b1705669c44f
